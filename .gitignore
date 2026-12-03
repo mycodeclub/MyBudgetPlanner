@@ -1,0 +1,22 @@
+# OS / IDE
+.DS_Store
+.vs/
+.vscode/
+.idea/
+*.user
+
+# .NET
+bin/
+obj/
+*.db
+appsettings.*.local.json
+secrets.json
+
+# Node / Angular
+node_modules/
+dist/
+.angular/
+
+# Env
+.env
+*.env

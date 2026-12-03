@@ -1,0 +1,31 @@
+MyDecBudget.txt
+this is how I am managing my budget
+
+My Fix expenses
+ - car emi(29,343) & CC-Lone(11,615) ‎ = > 40,958/-
+ - Kids Fees - 10500
+ - Kids Transpotation Van fees - 6k
+ - For Running Home basic needs - 20k (send to mom -dad)
+ -  Then car running cost approx 30k in a month (nois & 7x0 - fule & wash / clenup)
+ - IIM Father Office Take care (min Electricity approx 10k + Clening staff - 6k + cleening goods - 3k + Grosery - 10k)
+
+  I am also willing for some savings.
+  total income is approx 1.4L
+
+  but some people may have more than 1 income sources
+
+------------------------------------------------------------------
+I am planning for a Budget planner app
+where pepole like me are unable to manage there expenses
+apart from above which is fix (we also have daily bases expenses, rent, cab booking, restorent bills, Ilness, Medicin, some events like birthday, aniversory, some emergency, some emergency fund, house repaing, construction, )
+
+people wonts savings
+but persionally my exp - I loss lot off mony in groseorry apps like Blinking & Groffer
+willing some app on mobile which can read data from My phone other apps like Groffer, Swiggy, zomatto, phonePay, sms, emails
+and get my expenss data.
+Draw a chart
+allow me set filters
+wont to query how much I have spend on zomato this month ,
+How much I spen of Egs, breds & milk.
+
+Help me with a project plan
